@@ -284,6 +284,10 @@ b, strong {
   font-weight: 400;
 }
 
+.thesis + .thesis {
+  margin-top: 12px;
+}
+
 /* ---------- Two-Column Content Sections ---------- */
 .content-section {
   display: grid;
@@ -291,6 +295,10 @@ b, strong {
   gap: 28px;
   padding: 30px 0;
   border-bottom: 1px solid var(--rule);
+}
+
+.content-section[hidden] {
+  display: none;
 }
 
 .content-section:last-of-type {
@@ -667,6 +675,10 @@ b, strong {
   margin: 8px 0 0;
   font-size: 0.94rem;
   color: var(--muted);
+}
+
+.pub-page-header .paper-tabs {
+  margin: 16px 0 0;
 }
 
 .pub-list {
